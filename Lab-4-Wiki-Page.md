@@ -21,7 +21,7 @@ Register here<br><br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(171).png?raw=true)<br><br>
 entering login details<br><br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(173).png?raw=true)<br><br>
-# 2.OAuth Login<br><br>
+# 2.OAuth Login:We used Gmail login here.....<br><br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(169).png?raw=true)
 <br><br>
 
