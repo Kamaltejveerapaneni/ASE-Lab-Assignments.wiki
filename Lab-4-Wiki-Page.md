@@ -1,4 +1,5 @@
-**Welcome to Lab 4 Wiki Page**
+**Welcome to Lab 4 Wiki Page**<br>
+
 The current assignment is all about creating an app with Login and Registration along with oauth login features.<br>
 <br>
 
@@ -9,7 +10,7 @@ The current assignment is all about creating an app with Login and Registration 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/reg%20(1).png?raw=true)
 # MAIN PAGE<br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/audio.png?raw=true)
-
+# 1.LOGIN AND REGISTRATION 
 # LOGIN PAGE<br>
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(160).png?raw=true)<br>
@@ -20,11 +21,15 @@ Register here<br><br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(171).png?raw=true)<br><br>
 entering login details<br><br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(173).png?raw=true)<br><br>
-# OAuth Login<br><br>
+# 2.OAuth Login<br><br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(169).png?raw=true)
+<br><br>
 
+# 3.ANDROID APPLICATION
 enter text here<br><br>
-![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/lab4ss2.JPG?raw=true)
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/lab4ss2.JPG?raw=true)<br><br>
+
+
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/lab4ss3.JPG?raw=true)
 
