@@ -1,5 +1,7 @@
 **Welcome to Lab 4 Wiki Page**
-The current assignment is all about creating an app with Login and Registration along with oauth login features.
+The current assignment is all about creating an app with Login and Registration along with oauth login features.<br>
+<br>
+
 **WIREFRAMES Login and Registration**<br>
 # LOGIN PAGE<br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/login.png?raw=true)
