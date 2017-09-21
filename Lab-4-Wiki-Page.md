@@ -5,19 +5,20 @@
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/reg%20(1).png?raw=true)
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/audio.png?raw=true)
 
-**LOGIN PAGE **<br>
+**LOGIN PAGE**<br>
 
-![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(160).png?raw=true)
-We have to enter our login details here
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(160).png?raw=true)<br>
+We have to enter our login details here<br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(175).png?raw=true)
 
-Register here
+Register here<br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(171).png?raw=true)
-
+entering login details<br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(173).png?raw=true)
-
+**OAuth Login**
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(169).png?raw=true)
 
+enter text here
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/lab4ss2.JPG?raw=true)
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/lab4ss3.JPG?raw=true)
