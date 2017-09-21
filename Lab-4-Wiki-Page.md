@@ -1,8 +1,10 @@
 **Welcome to Lab 4 Wiki Page**
-**WIREFRAMES Login and Registration**
-
+**WIREFRAMES Login and Registration**<br>
+# LOGIN PAGE<br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/login.png?raw=true)
+# REGISTRATION PAGE<br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/reg%20(1).png?raw=true)
+# MAIN PAGE<br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/audio.png?raw=true)
 
 **LOGIN PAGE**<br>
