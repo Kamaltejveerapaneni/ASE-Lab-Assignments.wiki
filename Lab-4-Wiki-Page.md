@@ -16,10 +16,11 @@ The current assignment is all about creating an app with Login and Registration 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(160).png?raw=true)<br>
 We have to enter our login details here<br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(175).png?raw=true)<br><br>
-
+# REGISTRATION PAGE:
+Here new users can register by clicking the signup here link in the login page to get to this page.User has to enter details email,phone number,password and also enter the confirm password details.<br>
 Register here<br><br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(171).png?raw=true)<br><br>
-entering login details<br><br>
+Hereafter registering user now has to enter the details like username and password to login into the android application page<br><br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(173).png?raw=true)<br><br>
 # 2.OAuth Login:We used Gmail login here.....<br><br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(169).png?raw=true)
