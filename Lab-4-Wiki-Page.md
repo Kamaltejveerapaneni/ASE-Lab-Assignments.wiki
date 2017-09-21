@@ -18,7 +18,7 @@ The current assignment is all about creating an app with Login and Registration 
 # LOGIN PAGE<br>
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(160).png?raw=true)<br>
-By entering username and password or by selecting OAuth login we used user can login to android application page or else user can register by using sign up link mentioned in the page .<br>
+By entering username and password or by selecting OAuth login we used, user can login to android application page or else user can register by using sign up link mentioned in the page .<br>
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/Screenshot%20(175).png?raw=true)<br><br>
 
@@ -41,6 +41,7 @@ After user enters credentials to login,user will be directed to this page where 
 
 
 This is the output obtained after entering text as fire which can also be done by using speech to text feature mentioned below
+
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/lab4ss3.JPG?raw=true)
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%204/documentation/lab4ss4.JPG?raw=true)
