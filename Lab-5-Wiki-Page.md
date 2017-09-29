@@ -10,21 +10,21 @@ c.Use the identified object to find it at your nearest shopping location.
 
 # WIREFRAMES
 
-# 1.WIREFRAME-TO POPULATE IMAGE
+## 1.WIREFRAME-TO POPULATE IMAGE
 To select an image from gallery 
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%205/documentation/1.png?raw=true)
 
 
 
-# 2.WIREFRAME-SELECT IMAGE:
+## 2.WIREFRAME-SELECT IMAGE:
 gives the image details in terms of items 
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%205/documentation/2.png?raw=true)
 
 
 
-# 3.WIREFRAME-SHOW LOCATION
+## 3.WIREFRAME-SHOW LOCATION
 after taking the image and getitng details cocerned to that we can be redirected to location where the object is available at the nearest.
 
 
