@@ -1,6 +1,6 @@
 # Welcome to ASE lab assignment 5 by Kamal Tej Veerapaneni
 
-# 1)Create an Android application for detecting captured images 
+<b> 1)Create an Android application for detecting captured images <b>
 
 a.Image should be populated by using Camera or Gallery.
 b.Identify the captured image using clarifai APIUse : https://clarifai.com/models
