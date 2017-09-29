@@ -32,8 +32,8 @@ after taking the image and getitng details cocerned to that we can be redirected
 
 In this app we can identify the image by using clarify api key we got from online.
 
-
-<b>a)Here by opting to goto images folder we can goto the gallery where we can select the image we need to in order for us to get details concerning it.
+## a)KT APP
+<b>Here by opting to goto images folder we can goto the gallery where we can select the image we need to in order for us to get details concerning it.
 Or 
 we can take a new image using camera in our phone and then populate the image from gallery<b>
 
@@ -42,8 +42,8 @@ we can take a new image using camera in our phone and then populate the image fr
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%205/documentation/Screenshot_20170928-200753.png?raw=true)
 
-
-<b>b)By selecting any image,in this case we choose an image of "spectacles" by using clarify api we got details regarding the image i.e the spectacles information .<b>
+## b)Select Image
+<b>By selecting any image,in this case we choose an image of "spectacles" by using clarify api we got details regarding the image i.e the spectacles information .<b>
 This shows the percentage match for the chosen image from the gallery.
 
 
