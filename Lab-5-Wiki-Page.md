@@ -3,7 +3,8 @@
 # 1)Create an Android application for detecting captured images 
 
 a.Image should be populated by using Camera or Gallery.
-b.Identify the captured image using clarifai APIUse : https://clarifai.com/modelsc.Use the identified object to find it at your nearest shopping location.
+b.Identify the captured image using clarifai APIUse : https://clarifai.com/models
+c.Use the identified object to find it at your nearest shopping location.
 
 
 
