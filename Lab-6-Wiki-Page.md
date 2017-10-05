@@ -12,14 +12,14 @@ Complete the following tasks with Ionic Framework:
 
 Below are the screenshots which describe the given tasks:<br>
 
-Login page: <br>
+**Login page:** <br>
 By entering login details correctly we can be directed to mashup application page 
 
 
 ![Login](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/1.png?raw=true)
 
 **Using OAuth login:**
-We can also be directed into the web page using Gmail login here.
+We can also be directed to the web page using Gmail login here.
 
 
 ![oauth](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/2.png?raw=true)
@@ -32,13 +32,21 @@ This is the application page we will be directed by filling login details.
 Here we used two applications facePlusPlus and clarify 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/5.png?raw=true)
 
+<br>
+By speaking using microphone, text will be visible
+
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/6.png?raw=true)
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/7.png?raw=true)
 
+
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/8.png?raw=true)
 
+<br>Here we can find the sentiment related to the text that is seen in the text area
+
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/9.png?raw=true)
+
+
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/a1.PNG?raw=true)
 
