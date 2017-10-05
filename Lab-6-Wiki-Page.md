@@ -1,4 +1,7 @@
-Kamal tej
+Name: **Kamal tej**   Class Id:**43**
+
+***
+
 
 
 <b>Objective :</b><br>
@@ -9,10 +12,55 @@ Complete the following tasks with Ionic Framework:
 
 Below are the screenshots which describe the given tasks:<br>
 
-Launching the application, the first screen looks like below:<br>
+Login page: <br>
+By entering login details correctly we can be directed to mashup application page 
 
 
+![Login](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/1.png?raw=true)
+
+**Using OAuth login:**
+We can also be directed into the web page using Gmail login here.
 
 
+![oauth](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/2.png?raw=true)
 
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/3.png?raw=true)
+
+**Home Page:**
+This is the application page we will be directed by filling login details.
+
+Here we used two applications facePlusPlus and clarify 
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/5.png?raw=true)
+
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/6.png?raw=true)
+
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/7.png?raw=true)
+
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/8.png?raw=true)
+
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/9.png?raw=true)
+
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/a1.PNG?raw=true)
+
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/a2.PNG?raw=true)
+
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/a4.PNG?raw=true)
+
+
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/a5.PNG?raw=true)
+
+
+**Wireframes <br>**
+**Wireframe-Login Page<br>**
+
+
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/login.png?raw=true)
+
+**Wireframe-Home Page<br>**
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/mash.png?raw=true)
+
+
+2. Write at least 3 unit test cases related to your application.
+
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%206/Documentation/Screenshot%20(214).png?raw=true)
 
