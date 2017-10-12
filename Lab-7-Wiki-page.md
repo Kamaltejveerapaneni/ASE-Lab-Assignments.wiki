@@ -62,10 +62,21 @@ By entering the name of a movie we can see the movie details as shown below.<br>
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%207/documentation/bahubali.PNG?raw=true)<br>
 
-
+**ANDROID:**
 
 **Cordova plugin page:Splash Screen**<br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%207/documentation/android.png?raw=true)
+
+**Login Page:**<br>
+
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%207/documentation/android-1.PNG?raw=true)
+
+**Registration Page:**<br>
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%207/documentation/android-2.PNG?raw=true)
+
+
+**Home Page:**<br>
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%207/documentation/android-3.PNG?raw=true)
 
 
 **Using Yslow:Login Page**<br>
