@@ -1,4 +1,11 @@
-#Lab assignment 7
+LAB 7 WIKI 
+***
+
+ **NAME:** KAMAL TEJ VEERAPANENI<br>
+ **CLASS ID:**43 
+
+***
+
 
 
 
