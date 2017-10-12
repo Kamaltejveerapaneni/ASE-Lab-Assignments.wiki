@@ -25,7 +25,8 @@ The Application is a combination of 4 pages namely
 * Home Page
 * Cordova Plugin Page
 
-** Login Page:**<br>
+**Login Page:**
+<br>
 The Login page is used to access the content of the application. The user details are the validation that the user has right to access the content of the application. It contains 2 fields namely
 
 1. username
@@ -39,11 +40,13 @@ The Login page is used to access the content of the application. The user detail
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%207/documentation/Login%20page%20(2).png?raw=true)
 <br>
 **Registration Page:**
-The Registration page is used to register the user. The registration page contains 3 fields namely
+The Registration page is used to register the user. The registration page contains 5 fields namely
 
-username
-Password
-Confirm password.
+* username
+* E-mail address
+* SSO
+* Password
+* Mobile number
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%207/documentation/register%20page%20(2).png?raw=true)
 
@@ -55,22 +58,28 @@ Confirm password.
 This is the application page we will be directed to after filling login details.
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%207/documentation/home%20page.png?raw=true)
 
-Cordova plugin page:
-By entering the name of a movie we can see the movie details clearly.
+By entering the name of a movie we can see the movie details as shown below.<br>
 
-**Yslow:<**br>
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%207/documentation/bahubali.PNG?raw=true)<br>
 
+
+
+**Cordova plugin page:Splash Screen**<br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%207/documentation/android.png?raw=true)
 
 
-
+**Using Yslow:Login Page**<br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%207/documentation/Screenshot%20(225).png?raw=true)
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%207/documentation/Screenshot%20(226).png?raw=true)
 
+
+**Registration Page**<br>
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%207/documentation/Screenshot%20(223).png?raw=true)
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%207/documentation/Screenshot%20(224).png?raw=true)
+
+**Home Page**<br>
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%207/documentation/Screenshot%20(219).png?raw=true)
 
