@@ -34,8 +34,7 @@ When this file is successfully executed, open the link in the browser and access
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/login_page.png?raw=true)
 
 When a user logs into the application, home page also runs on the same server and looks like
-![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/home_page.png?raw=true)
-
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/homepage.png?raw=true)
 Sample JSON response for the created REST service
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/json.PNG?raw=true)
 
@@ -43,19 +42,16 @@ On integrating the results into the application, the results are shown as
 
 Search functionality displaying Zoo in Kansas City
 
-![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/search_results-1.png?raw=true)
-
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/search-results-1.png?raw=true)
 
 
 Similar search functionality for searching Museums in Kansas City
 
-![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/search_results_museum-2.png?raw=true)
-
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/search-results_museum-2.png?raw=true)
 
 Similar search functionality for searching Parks in Kansas City
 
-![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/search_results_park-3.png?raw=true)
-
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/search-results_park-3.png?raw=true)
 
 **References:**
 
