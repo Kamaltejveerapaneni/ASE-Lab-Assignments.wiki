@@ -31,7 +31,7 @@ Once the server is started, we will run the client.js file same as above
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/client%20index.PNG?raw=true)
 
 When this file is successfully executed, open the link in the browser and access index.html via this URL launches the application as below
-![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/login_page.png?raw=true)
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/Login-page.png?raw=true)
 
 When a user logs into the application, home page also runs on the same server and looks like
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/homepage.png?raw=true)
