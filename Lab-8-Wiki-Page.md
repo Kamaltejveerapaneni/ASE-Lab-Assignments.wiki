@@ -57,8 +57,10 @@ Similar search functionality for searching Parks in Kansas City
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%208/Documentation/search_results_park-3.png?raw=true)
 
 
+**References:**
 
-
+1.[https://www.tutorialspoint.com/restful/](https://www.tutorialspoint.com/restful/)<br>
+2.[https://developer.foursquare.com/](https://developer.foursquare.com/)
 
 
 
