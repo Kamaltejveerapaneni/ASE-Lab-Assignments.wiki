@@ -17,12 +17,15 @@ MongoDB is a free and open-source cross-platform document-oriented database prog
 
 Foursquare API 
 
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%209/Documentation/img1.PNG?raw=true)
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%209/Documentation/Screenshot%20(302).png?raw=true)
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%209/Documentation/Screenshot%20(303).png?raw=true)
+<br>
+After performing delete operation we get:
 
-
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%209/Documentation/img2.PNG?raw=true)
 
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%209/Documentation/Screenshot%20(305).png?raw=true)
