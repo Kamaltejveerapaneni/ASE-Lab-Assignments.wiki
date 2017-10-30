@@ -23,17 +23,18 @@ Foursquare API
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%209/Documentation/Screenshot%20(303).png?raw=true)
 <br>
-After performing delete operation we get:
-
-![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%209/Documentation/img2.PNG?raw=true)
 
 
-![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%209/Documentation/Screenshot%20(305).png?raw=true)
+**DATABASE IMAGES:**
+ 
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%209/Documentation/img3.PNG?raw=true)
 
 
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%209/Documentation/Screenshot%20(304).png?raw=true)
 
 
+After performing delete operation we get:
 
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%209/Documentation/img2.PNG?raw=true)
 
 
