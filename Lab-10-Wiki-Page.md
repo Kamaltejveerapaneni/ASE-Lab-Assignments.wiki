@@ -42,7 +42,7 @@ Heroku is a cloud platform as a service (PaaS) supporting several programming la
 ***
 
 # Command Prompt Steps:
-<br>
+
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%2010/documentation/kamal%201.JPG?raw=true)
 
 
