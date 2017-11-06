@@ -17,6 +17,9 @@ It also adds the ability to download applications from the Google Play Store.
 <br>
 Android Wear supports Bluetooth, Wi-Fi,3G and LTE connectivity, as well as a range of features and applications. Watch face styles include round, square and rectangular.
 <br><br>
+
+***
+
 **Android Wear images**<br><br>
 
 a)<br><br>![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%2010/documentation/Screenshot_1509931966.png?raw=true)<br><br>
@@ -28,6 +31,12 @@ c)<br><br>![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/ma
 
 
 d)<br><br>![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%2010/documentation/Screenshot_1509931983.png?raw=true)<br><br>
+
+***
+# Heroku:
+Heroku is a cloud platform as a service (PaaS) supporting several programming languages that is used as a web application deployment model. Heroku, one of the first cloud platforms, has been in development since June 2007, when it supported only the Ruby programming language, but now supports Java, Node.js, Scala, Clojure, Python, PHP, and Go.For this reason, Heroku is said to be a polyglot platform as it lets the developer build, run and scale applications in a similar manner across all the languages.
+
+***
 
 # Actions implemented in Command Prompt
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%2010/documentation/kamal%201.JPG?raw=true)
@@ -42,7 +51,7 @@ d)<br><br>![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/ma
 
 
 
-
+***
 
 **HEROKU IMAGES**
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%2010/documentation/Screenshot%20(311).png?raw=true)
