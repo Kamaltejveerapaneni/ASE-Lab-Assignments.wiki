@@ -67,6 +67,6 @@ Deployed Lab 8 assignment using heroku
 ![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%2010/documentation/Screenshot%20(312).png?raw=true)
 
 
-![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%2010/documentation/Screenshot%20(317).png?raw=true)
+![](https://github.com/Kamaltejveerapaneni/ASE-Lab-Assignments/blob/master/Lab%2010/documentation/Screenshot%20(318).png?raw=true)
 
 
